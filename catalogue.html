@@ -99,7 +99,7 @@
       if (!r.ok) throw new Error("local");
       return r.json();
     }).catch(function () {
-      return fetch("https://raw.githubusercontent.com/wezzo72/the-witness-remains-ministry/main/catalogue.json").then(function (r) { return r.json(); });
+      return fetch("https://cdn.jsdelivr.net/gh/wezzo72/the-witness-remains-ministry@main/catalogue.json").then(function (r) { return r.json(); });
     }).then(start).catch(function () {
       document.getElementById("list").innerHTML = "<p>The inventory file did not load.</p>";
     });
